@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@font-face {
+    font-family: "Norse Bold";
+    src: url('/fonts/Norsebold.otf') format('opentype');
+}
+
+
+@theme {
+ --font-norsebold: "Norse Bold";
+ --font-roboto: Roboto;
+}
